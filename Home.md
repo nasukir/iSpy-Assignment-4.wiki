@@ -3,7 +3,7 @@ iSpy is a privacy-first software company dedicated to protecting individuals and
 
 # License
 GNU General Public License (GPL v3) Pros: GPL v3 is a copyleft license that requires any derivative works or modifications to also be open-sourced under the same license. This ensures that improvements made by third parties remain freely available, fostering a transparent and collaborative security community. Additionally, GPL v3 includes protections against patent-related issues. Cons: GPL’s copyleft nature can limit integration with proprietary software, which might be restrictive if iSpy hopes to collaborate with enterprise partners who prefer proprietary solutions. Best For: Projects that prioritize transparency and open collaboration, where it’s essential that all derivatives remain open-source.
-
+[[license](https://www.gnu.org/licenses/gpl-3.0.en.html))
 # Reasoning
 Given iSpy’s focus on privacy and security, GPL v3 or MPL 2.0 would likely align best with its mission. GPL v3 is ideal for maximizing transparency and collaboration, ensuring that all derivative privacy tools remain open-source. MPL 2.0 offers a more flexible middle-ground, still protecting core code while being enterprise-friendly if iSpy wants to reach a broader audience.
 
